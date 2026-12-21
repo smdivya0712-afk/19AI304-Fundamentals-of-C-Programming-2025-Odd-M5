@@ -39,7 +39,39 @@
 ### Step 12: 
   Stop
 # Program:
+#include <stdio.h>
+
+void swapv(int x, int y) { int temp;
+
+temp = x;
+x = y;
+y = temp;
+
+printf("After swapping in call by value: %d %d\n", x, y);
+}
+
+void swapr(int *x, int *y) { int temp;
+
+temp = *x;
+*x = *y;
+*y = temp;
+}
+
+int main() { int a = 10, b = 20;
+
+printf("Before call by value: %d %d\n", a, b);
+swapv(a, b);
+printf("After call by value: %d %d\n", a, b);
+
+printf("Before call by reference: %d %d\n", a, b);
+swapr(&a, &b);
+printf("After call by reference: %d %d\n", a, b);
+
+return 0;
+}
 # Output:
+<img width="768" height="280" alt="image" src="https://github.com/user-attachments/assets/e8d4b8c5-b701-46b7-a924-3647ca02fd17" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -77,7 +109,27 @@
 ### Step 10:
   Stop
 # Program:
+#include <stdio.h>
+
+int fibo(int x) { if (x == 0 || x == 1) return x; else return fibo(x - 1) + fibo(x - 2); }
+
+int main() { int n, i;
+
+printf("Enter the number of terms: ");
+scanf("%d", &n);
+
+printf("Fibonacci series: ");
+
+for (i = 0; i < n; i++)
+{
+    printf("%d ", fibo(i));
+}
+
+return 0;
+}
 # Output:
+<img width="765" height="285" alt="image" src="https://github.com/user-attachments/assets/17b09106-f0e4-4355-b7c7-981bee2d737f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -119,7 +171,39 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+#include <stdio.h>
+
+void printEvenOdd(int cur, int limit) { if (cur > limit) return;
+
+if (cur + 2 > limit)
+    printf("%d", cur);
+else
+{
+    printf("%d, ", cur);
+    printEvenOdd(cur + 2, limit);
+    return;
+}
+
+printEvenOdd(cur + 2, limit);
+}
+
+int main() { int lowerLimit, upperLimit;
+
+printf("Enter lower limit: ");
+scanf("%d", &lowerLimit);
+
+printf("Enter upper limit: ");
+scanf("%d", &upperLimit);
+
+printf("Numbers are: ");
+
+printEvenOdd(lowerLimit, upperLimit);
+
+return 0;
+}
 # Output:
+<img width="771" height="301" alt="image" src="https://github.com/user-attachments/assets/d39a53a6-f30e-4af4-82ae-ff0344207d43" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -161,7 +245,39 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+void printEvenOdd(int cur, int limit) { if (cur > limit) return;
+
+if (cur + 2 > limit)
+    printf("%d", cur);
+else
+{
+    printf("%d, ", cur);
+    printEvenOdd(cur + 2, limit);
+    return;
+}
+
+printEvenOdd(cur + 2, limit);
+}
+
+int main() { int lowerLimit, upperLimit;
+
+printf("Enter lower limit: ");
+scanf("%d", &lowerLimit);
+
+printf("Enter upper limit: ");
+scanf("%d", &upperLimit);
+
+printf("Numbers are: ");
+
+printEvenOdd(lowerLimit, upperLimit);
+
+return 0;
+}
 # Output:
+<img width="785" height="301" alt="image" src="https://github.com/user-attachments/assets/93a5b0a4-7095-40d8-9526-fd35a8b05436" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -197,6 +313,34 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+#include <stdio.h>
+
+void displayArray(int *arr, int size) { int i;
+
+for (i = 0; i < size; i++)
+{
+    printf("%d ", *(arr + i));
+}
+}
+
+int main() { int arr[5], i;
+
+printf("Enter 5 elements: ");
+
+for (i = 0; i < 5; i++)
+{
+    scanf("%d", &arr[i]);
+}
+
+printf("Array elements are: ");
+
+displayArray(arr, 5);
+
+return 0;
+}
+
 # Output:
+<img width="787" height="306" alt="image" src="https://github.com/user-attachments/assets/23fa7fe3-d015-453b-b2ed-13d26421e5dc" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
